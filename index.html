@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#0F0E0C" />
+  <meta name="description" content="Dominic Cafe and Bistro — Fordingbridge. Breakfast, lunch, burgers, salads, desserts and more." />
+  <title>Dominic Cafe & Bistro — Fordingbridge</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Italiana&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="lang-en is-loading">
+
+  <!-- ===== WELCOME SPLASH ===== -->
+  <div id="welcome-splash" aria-hidden="true">
+    <div class="splash-veil"></div>
+    <div class="splash-content">
+      <div class="splash-monogram">
+        <span class="mono-line mono-line-top"></span>
+        <span class="mono-letter">D</span>
+        <span class="mono-line mono-line-bot"></span>
+      </div>
+      <h1 class="splash-title">
+        <span class="splash-title-word">Dominic</span>
+        <span class="splash-title-and">&amp;</span>
+        <span class="splash-title-word">Cafe</span>
+        <span class="splash-title-bistro">Bistro</span>
+      </h1>
+      <p class="splash-est">EST · FORDINGBRIDGE</p>
+      <div class="splash-greetings" aria-live="polite">
+        <span class="greet greet-en">Welcome</span>
+        <span class="greet greet-tr">Ho&#351; Geldiniz</span>
+        <span class="greet greet-pl">Witamy</span>
+      </div>
+      <div class="splash-shimmer"></div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header id="main-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">D</span>
+        <span class="brand-text">
+          <span class="brand-name">Dominic</span>
+          <span class="brand-sub">Cafe &amp; Bistro</span>
+        </span>
+      </a>
+
+      <div class="header-tools">
+        <div class="lang-switcher" role="tablist" aria-label="Language">
+          <button class="lang-btn active" data-lang="en" role="tab" aria-selected="true">EN</button>
+          <button class="lang-btn" data-lang="tr" role="tab" aria-selected="false">TR</button>
+          <button class="lang-btn" data-lang="pl" role="tab" aria-selected="false">PL</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-bg" style="background-image: url('DSC01187.JPG');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-i18n="hero.eyebrow">Fine British &amp; Mediterranean</p>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Dominic</span>
+        <span class="hero-title-amp">·</span>
+        <span class="hero-title-line">Cafe &amp; Bistro</span>
+      </h1>
+      <p class="hero-tag" data-i18n="hero.tag">Where every plate tells a story</p>
+
+      <div class="hero-meta">
+        <div class="meta-block">
+          <span class="meta-label" data-i18n="hero.address">Address</span>
+          <span class="meta-value">28-32 High Street, Fordingbridge · SP6 1AX</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-block">
+          <span class="meta-label" data-i18n="hero.hours">Opening Hours</span>
+          <span class="meta-value">
+            <span data-i18n="hero.hoursLine1">Mon–Sat 08:30 – 16:30</span><br/>
+            <span data-i18n="hero.hoursLine2">Sun 10:00 – 16:30 · Tue Closed</span>
+          </span>
+        </div>
+      </div>
+
+      <a href="#menu" class="hero-cta">
+        <span data-i18n="hero.cta">Explore the Menu</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ===== STICKY CATEGORY NAV ===== -->
+  <nav id="category-nav" aria-label="Menu categories">
+    <div class="cat-inner" id="cat-inner">
+      <!-- chips injected by app.js -->
+    </div>
+  </nav>
+
+  <!-- ===== MENU ===== -->
+  <main id="menu">
+    <header class="menu-header">
+      <span class="menu-flourish"></span>
+      <h2 class="menu-h2" data-i18n="menu.title">The Menu</h2>
+      <p class="menu-sub" data-i18n="menu.sub">Crafted daily with the finest local produce</p>
+      <span class="menu-flourish"></span>
+    </header>
+
+    <div id="menu-sections">
+      <!-- sections injected by app.js -->
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="main-footer">
+    <div class="footer-inner">
+      <div class="foot-col foot-brand">
+        <div class="foot-mark">D</div>
+        <div class="foot-name">Dominic Cafe &amp; Bistro</div>
+        <p class="foot-tag" data-i18n="footer.tag">A taste of the British countryside, with a Mediterranean heart.</p>
+      </div>
+
+      <div class="foot-col">
+        <h4 data-i18n="footer.visit">Visit Us</h4>
+        <p>28-32 High Street<br/>Fordingbridge<br/>SP6 1AX</p>
+      </div>
+
+      <div class="foot-col">
+        <h4 data-i18n="footer.hours">Hours</h4>
+        <p>
+          <span data-i18n="footer.monsat">Mon – Sat</span> · 08:30 – 16:30<br/>
+          <span data-i18n="footer.sunday">Sunday</span> · 10:00 – 16:30<br/>
+          <span data-i18n="footer.tuesday">Tuesday</span> · <em data-i18n="footer.closed">Closed</em>
+        </p>
+      </div>
+
+      <div class="foot-col">
+        <h4 data-i18n="footer.scan">Scan & Order</h4>
+        <div class="qr-placeholder" aria-hidden="true">
+          <div class="qr-grid"></div>
+          <span class="qr-caption" data-i18n="footer.qrCap">Scan the table QR</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Dominic Cafe &amp; Bistro · <span data-i18n="footer.rights">All rights reserved</span></p>
+    </div>
+  </footer>
+
+  <!-- ===== ITEM MODAL ===== -->
+  <div id="item-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-shell">
+      <button class="modal-close" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-image">
+        <img id="modal-img" alt="" />
+        <div class="modal-image-fade"></div>
+      </div>
+      <div class="modal-body">
+        <span class="modal-cat" id="modal-cat">Category</span>
+        <h3 id="modal-title">Item</h3>
+        <p id="modal-desc"></p>
+        <div class="modal-meta">
+          <span class="modal-price" id="modal-price">£0.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MENU ASSISTANT ===== -->
+  <aside id="menu-chatbot" class="chatbot" aria-label="Dominic menu assistant">
+    <div class="chatbot-hint" id="chatbot-hint">Welcome, I can help with the menu.</div>
+
+    <section class="chatbot-panel" id="chatbot-panel" aria-hidden="true">
+      <header class="chatbot-head">
+        <div>
+          <span class="chatbot-kicker">Dominic</span>
+          <h2 id="chatbot-title">Menu Assistant</h2>
+        </div>
+        <button class="chatbot-close" id="chatbot-close" type="button" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </header>
+
+      <div class="chatbot-messages" id="chatbot-messages" aria-live="polite"></div>
+
+      <div class="chatbot-quick" id="chatbot-quick">
+        <button type="button" data-chat-prompt="Diet menu">Diet</button>
+        <button type="button" data-chat-prompt="Hot drinks">Hot</button>
+        <button type="button" data-chat-prompt="Cold drinks">Cold</button>
+        <button type="button" data-chat-prompt="Iced drinks">Iced</button>
+      </div>
+
+      <form class="chatbot-form" id="chatbot-form">
+        <input id="chatbot-input" type="text" autocomplete="off" placeholder="Ask about the menu" aria-label="Ask about the menu" />
+        <button id="chatbot-send" type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+      </form>
+    </section>
+
+    <button class="chatbot-toggle" id="chatbot-toggle" type="button" aria-label="Open menu assistant" aria-expanded="false" aria-controls="chatbot-panel">
+      <img src="pngwing.com.png" alt="" loading="eager" decoding="async" />
+      <span class="chatbot-pulse" aria-hidden="true"></span>
+    </button>
+  </aside>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/menu-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
